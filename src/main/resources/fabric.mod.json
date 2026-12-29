@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "backrooms_village",
+  "version": "${version}",
+  "name": "Backrooms Village",
+  "description": "A peaceful village dimension. Press L to travel there.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.alexius.backroomsvillage.BackroomsVillage"],
+    "client": ["de.alexius.backroomsvillage.BackroomsVillageClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
