@@ -29,7 +29,6 @@ public class BackroomsVillage implements ModInitializer {
                             player.teleportTo(destination, 0.5, 96.0, 0.5,
                                     java.util.Set.of(), player.getYRot(), player.getXRot(), true);
                             player.setDeltaMovement(0.0, -0.65, 0.0);
-                            player.hurtMarked = true;
                             return Command.SINGLE_SUCCESS;
                         })));
     }
