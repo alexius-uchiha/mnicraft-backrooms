@@ -3,7 +3,7 @@
   "id": "backrooms_village",
   "version": "${version}",
   "name": "Backrooms Village",
-  "description": "A peaceful village dimension. Press L to travel there.",
+  "description": "A peaceful green village dimension. Press L to fall into the village.",
   "environment": "*",
   "entrypoints": {
     "main": ["de.alexius.backroomsvillage.BackroomsVillage"],
